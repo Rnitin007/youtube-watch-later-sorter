@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Watch Later Sorter</title>
+<style>
+  :root { color-scheme: light dark; --surface: #fff; --raised: #f2f2f2; --ink: #0f0f0f; --quiet: #5c5c5c; }
+  @media (prefers-color-scheme: dark) { :root { --surface: #212121; --raised: #383838; --ink: #f1f1f1; --quiet: #b3b3b3; } }
+  body { width: 340px; box-sizing: border-box; margin: 0; padding: 18px; font: 14px/20px Roboto, 'Segoe UI', Arial, sans-serif; color: var(--ink); background: var(--surface); }
+  header { display: flex; align-items: center; gap: 12px; }
+  h1 { margin: 0; font-size: 18px; line-height: 24px; }
+  small { display: block; font-size: 12px; line-height: 16px; color: var(--quiet); }
+  p { margin: 12px 0 0; color: var(--quiet); }
+  a { display: block; margin-top: 8px; padding: 8px 16px; font-weight: 500; text-align: center; text-decoration: none; color: var(--surface); background: var(--ink); border-radius: 18px; }
+  a:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  ol { margin: 18px 0 0; padding: 0; list-style: none; counter-reset: step; }
+  li { position: relative; padding: 2px 0 14px 38px; counter-increment: step; }
+  li::before { content: counter(step); position: absolute; left: 0; top: 0; width: 24px; height: 24px; font-weight: 700; line-height: 24px; text-align: center; background: var(--raised); border-radius: 50%; }
+  li:not(:last-child)::after { content: ''; position: absolute; left: 11px; top: 28px; bottom: 4px; width: 2px; background: var(--raised); }
+  li span { display: block; color: var(--quiet); }
+  footer { padding-top: 12px; color: var(--quiet); border-top: 1px solid var(--raised); }
+</style>
+</head>
+<body>
+  <header>
+    <svg width="50" height="35" viewBox="0 0 28.57 20" role="img" aria-label="YouTube">
+      <path fill="#f03" d="M27.97 3.12A3.58 3.58 0 0 0 25.45.6C23.22 0 14.29 0 14.29 0S5.35 0 3.12.6A3.58 3.58 0 0 0 .6 3.12C0 5.35 0 10 0 10s0 4.65.6 6.88a3.58 3.58 0 0 0 2.52 2.52c2.23.6 11.17.6 11.17.6s8.93 0 11.16-.6a3.58 3.58 0 0 0 2.52-2.52c.6-2.23.6-6.88.6-6.88s0-4.65-.6-6.88Z"/>
+      <path fill="#fff" d="M11.43 14.29 18.85 10l-7.42-4.29v8.58Z"/>
+    </svg>
+    <div>
+      <h1>Watch Later Sorter</h1>
+      <small>Works with YouTube, not made by YouTube</small>
+    </div>
+  </header>
+  <p>Sorts the videos in your YouTube Watch Later list into playlists, such as Music or Cooking &amp; Food.</p>
+  <ol>
+    <li><b>Go to your Watch Later list</b><a href="https://www.youtube.com/playlist?list=WL" target="_blank">Open Watch Later</a></li>
+    <li><b>Click "Sort my videos"</b><span>It's in the box at the bottom right of the page. Nothing moves yet.</span></li>
+    <li><b>Check the list</b><span>Wrong playlist? Pick another one from the menu next to the video.</span></li>
+    <li><b>Click "Move"</b><span>Or "Try 5 first" to test it. Keep the tab open until it's done.</span></li>
+    <li><b>Changed your mind?</b><span>Click "Undo last run" to put the videos back.</span></li>
+  </ol>
+  <footer>No box on the page? Sign in to YouTube and refresh it.</footer>
+</body>
+</html>

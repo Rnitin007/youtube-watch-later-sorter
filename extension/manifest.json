@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Watch Later Sorter",
+  "version": "1.4.3",
+  "description": "Sorts your YouTube Watch Later videos into playlists. You check the list first, and can undo. No AI, API or extra account needed.",
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "action": {
+    "default_title": "How to use Watch Later Sorter",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.youtube.com/*"
+      ],
+      "js": [
+        "core.js",
+        "categories.js",
+        "panel.js"
+      ],
+      "world": "MAIN",
+      "css": [
+        "panel.css"
+      ]
+    }
+  ]
+}
